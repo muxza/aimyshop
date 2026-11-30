@@ -1,0 +1,38 @@
+# 依赖与本地数据
+node_modules/
+package-lock.json.bak
+
+# 运行产物（Skill 默认写到 OS temp，这里只兜底）
+temp/
+memory/
+sessions/
+*.log
+*.zip
+*.bak
+*.bak.*
+
+# 凭据：绝不入库
+.env
+.env.*
+.npmrc
+.netrc
+*.pem
+*.p12
+*.pfx
+*.key
+config/*.local.json
+config/*secret*.json
+aimyshop-shared/
+.aimy/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

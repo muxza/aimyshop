@@ -1,0 +1,731 @@
+{
+  "version": 1,
+  "strategy": "base+family+industry+content-addressed-objects",
+  "base": {},
+  "families": {
+    "new_default_theme": {
+      "files": {
+        "templates/page.faqs.json": "87d187d7d1ea91895ba8f5a69128b5aef177efbad16d696605ee7419ebb9fb79",
+        "templates/page.find-a-store.json": "338d1f1c3f03e3a3646c8964607de1c4c7f2e17a9dbafd8eef0420c345b87ffc"
+      },
+      "industries": {
+        "abode": {
+          "files": {
+            "config/settings_data.json": "87ee7c546731f62e8e37329dcdb2b498af1475709a14ace33483eee2042b2e4a",
+            "sections/footer-group.json": "aa89cada67a3b2af760215ec1b73af2e349cbfd059cf9f39542aeb9e685d2a6a",
+            "sections/header-group.json": "dfbc97c0bb46a01234385ad31c7a826d5433f11513585e01e71c61b196b14c06",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "99e1507d0bcc263ed83717dbccdb1f6f8024cc0853bb2a5d1cbd1e29468aabcc",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "agriculture_industry": {
+          "files": {
+            "config/settings_data.json": "491ef76b37ba3ce4d3a81b501fb45938f76dbbd768b0f1b5332eaff1ced92536",
+            "sections/footer-group.json": "d22300188a0b62051b27040936f761c8465d8b85f3f70bbb5ce446624283ddd4",
+            "sections/header-group.json": "27eb71562403ce4ad1af86bb2a21c0066d200b5ea8db055885464d183d676ac6",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "8d4ef79ac1bd09efca7b482d5d235d3c68a7021d8f2b1e2880c3983473eddd4f",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "architecture": {
+          "files": {
+            "config/settings_data.json": "3f66993f10ab14c33d25993f552fcd8f084deeab218ac11f6edd14de3fb617e4",
+            "sections/footer-group.json": "70dce6abbf8a25296f9302665e0ff2b59325f239ee02947f65b13828441a6335",
+            "sections/header-group.json": "c5ec3824a82bff8d3da0235af96e5376afaf223d9b86416adc3394d887ec8337",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "7085d813347ddec327bf6d092b2e8b8c003ef872cfe8f79c5c5bc738cc3c6a66",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "automation": {
+          "files": {
+            "config/settings_data.json": "5e65e695b73593489c643c9e67e75e100c2f3522f1b38091a74253518d6a1963",
+            "sections/footer-group.json": "33bd19739f02b663bd379a17bec4735699169e93f629dd5da5034f5ae8aad7eb",
+            "sections/header-group.json": "7333dd0353c04a6f60fd82aefeee32e4d816902c54907eb7042cf6c84512ff06",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "431fbb74f95dc87043ca04dbd92f6acda1f6d48e288137554efe858295cba056",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "baby": {
+          "files": {
+            "config/settings_data.json": "aec672034e79bfa9918bd233c5c4569a780c562113f80dcb098bcb613318668b",
+            "sections/footer-group.json": "94fbb487c3daa5feeb028f36e1c301f734a177a2acd512316f8859569c78baf6",
+            "sections/header-group.json": "4ff83aea0e06017fa621db81637cd3d2040df5d1ecdcf871d84ab9ee14fd15c3",
+            "templates/collection.json": "24f997aa5b4e00c67a2b9be6ad569d4f2860e8ff91f90692468176425b503ee7",
+            "templates/home.json": "4632f3c48d5b9321eb7141648455ec8f66dad27e3fd4cb0a362e2c25103355bf",
+            "templates/page.about-us.json": "8af8d4c914dada15258ee2d3015cde5052e1aad74171e3c7d9aa01878f1cd081",
+            "templates/product.json": "f01e9ccbec27d091489ad8eb2cb9789e98310785efd683cc03936b86c105dae9"
+          }
+        },
+        "bags": {
+          "files": {
+            "config/settings_data.json": "c505bd9ca749e17aea910611dff0b736254db633cc935da14122c10927eb27d8",
+            "sections/footer-group.json": "8cb05345aff5318405e99d837d25605fe85024a3d65809380fdb9d33cdcaee1e",
+            "sections/header-group.json": "4e3e88814d1f1320551f24a1ed3c1d5ecde71ddc24c3a9fcff1b00bcb0cb8b51",
+            "templates/collection.json": "24f997aa5b4e00c67a2b9be6ad569d4f2860e8ff91f90692468176425b503ee7",
+            "templates/home.json": "d1208b87432e6828c5449c5652bb2b9e221ef2f72b04dc29bd712f7bd5ce4006",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6"
+          }
+        },
+        "bike": {
+          "files": {
+            "config/settings_data.json": "1d5548335454985ae8bbb33819fcb0c44d34bca657f6055d88d2afc1214b34e3",
+            "sections/footer-group.json": "6998387de0fee2e55fe0c58dd4a7f1c820f41ae2947739d99432bdd4642d147f",
+            "sections/header-group.json": "e6db06efe3ab0e6e93a408c52e0a3bd9ef6fa3f435241d9c62389acc68143f6f",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "d78ad2eb4f639d3e212b05103d90535e347d0334851ecc57887315b766abe338",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "2aa9183e09a9051f717b4dadb3954470bfc15aa8f795f7c731ec915646ad2816"
+          }
+        },
+        "book": {
+          "files": {
+            "config/settings_data.json": "9bc093ba4fc5f130edef2ea777df8828af0829876d0ba1687e136b29bb2653a9",
+            "sections/footer-group.json": "2fbcb6a4c0d8d2b610ae7bdd4ab00b245406ca6e37cd3b25969e2a43f2636058",
+            "sections/header-group.json": "88f424176639b07a958fa84700c9f77a03c699d970323d6190adb1aed222ab05",
+            "templates/collection.json": "24f997aa5b4e00c67a2b9be6ad569d4f2860e8ff91f90692468176425b503ee7",
+            "templates/home.json": "746a3c684a936f0aa70d8258d77ed22e8d8f1d2383f503eac254faa26e230f04",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6"
+          }
+        },
+        "boutique": {
+          "files": {
+            "config/settings_data.json": "cd39726e8b29d19ad8ff5d51b0fdeccf32d65048a436ac3ff07de79d7afd9f08",
+            "sections/footer-group.json": "2b293361ed87c0ec075908378416ad96a1323345f9cbe6072b9252865b595ac0",
+            "sections/header-group.json": "fd5f7b1ffbbb3b591ca0440da319d3c975640761c62fc31b03214c87327c9324",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "5479d9526243d65c46341456a6c8f5282bd7ab9d1fbc93f9473457936b2c7692",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "3cc1c059a0be5645761f66a48c9a06492032d5378103552294531970bc337676"
+          }
+        },
+        "build_forge": {
+          "files": {
+            "config/settings_data.json": "9bf9fb161712a594b49b2eac7ce54b37ae61d69d91060882ce45bc2980f190d9",
+            "sections/footer-group.json": "ad2fe6718a688732ed13f36ab292a58304096d8b8814d63fbc19e4dbab1fd9b4",
+            "sections/header-group.json": "9f867fcb20d5c077e8e0166b6671573bafb62f60d0ef6ddb231518732ab39cf1",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "211cf19c485d550dbd86e45da48f54b5e3114d44aa91418738d5184242e605f4",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "ceramic": {
+          "files": {
+            "config/settings_data.json": "bb1df1015a4caa038464c247c8d625d14bf2a7a4ab9d3fbb9c3cdf1107b8b517",
+            "sections/footer-group.json": "f2d997816c615fb6d056fd068f05082e524daff0c1c0351d72ed14e4154d299a",
+            "sections/header-group.json": "f6c17e58c31cdf8b7a9679ba4d0633cf6f107a8c952db26f81e8011a2d5de0b5",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "4863adf99030d091ea64586c6a37405b0afb5eb71c1f82a24bd10e6d498181d9",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "2aa9183e09a9051f717b4dadb3954470bfc15aa8f795f7c731ec915646ad2816"
+          }
+        },
+        "christmas": {
+          "files": {
+            "config/settings_data.json": "eb7a29a62949dfcfaf8bced281bc42c408f3f4bd83c16a8e9c1163e617459629",
+            "sections/footer-group.json": "b9c70c31e2c907fa70ff62410b7aa72db028803a29958fbae330564772cdc66e",
+            "sections/header-group.json": "ca737b80316a7f29193280cadff0d84a469c1b7e184b4c5eb7959c6cabdeb45a",
+            "templates/collection.json": "00957a33d09ce6b89448d3f6a91bf64bf8fa0bf01ca816082fd1542e136bcf3b",
+            "templates/home.json": "727259e0be97ccb15258520ce5bfa14d8adbd1943dc09feb5c6429b0e9105b23",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "3cc1c059a0be5645761f66a48c9a06492032d5378103552294531970bc337676"
+          }
+        },
+        "coffee": {
+          "files": {
+            "config/settings_data.json": "15241165f564bc55ffae14be0ce62256b8d9a7feeb012adc5d080a6cb3a41f11",
+            "sections/footer-group.json": "cd7684d21286516dc9374051ca203d87cbae8c4191321422a54be00c34271094",
+            "sections/header-group.json": "e0cd8843f6218b476fec1cbf23d29141a0853698c1676af6118023b76377f679",
+            "templates/collection.json": "24f997aa5b4e00c67a2b9be6ad569d4f2860e8ff91f90692468176425b503ee7",
+            "templates/home.json": "3944b30a71b7b654c798a00038b7c15dce818126ec5dec0b5b71ebc1713ebae4",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "72bcf6cbba5a26a199e3ffdc3891a03699ee6dc88de71f4d50849359c883f3d9"
+          }
+        },
+        "construction": {
+          "files": {
+            "config/settings_data.json": "b51b59cde655653ec9c7173a6d240ac0db4a36677139c3e7beafe79827d51fb3",
+            "sections/footer-group.json": "c002f500e6382b5b5249e3d11f2536408cb7b0b565bfc98e848fe8732155421e",
+            "sections/header-group.json": "957088588e0857f2e7dc2a2db9d99b65bfa224ee4a6a2392f6a2b1bb2894e34f",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "1116244ce46d5754c5597a129e26dce0db8b45a605aa11b7c49a1fc34a55c276",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "electronic": {
+          "files": {
+            "config/settings_data.json": "6443c78fb6ec9e4337d3f8b4764f2cc4cbe0378bf441262625640e49d99ae237",
+            "sections/footer-group.json": "37c229b2f793f1f477f0869ce2e1fde3bad9a558cd4eaf5cd30d090ba6727a8b",
+            "sections/header-group.json": "b6db942649411d5aed6302505b59636539d34dde0e0f7cbbc7895b409510be94",
+            "templates/collection.json": "24f997aa5b4e00c67a2b9be6ad569d4f2860e8ff91f90692468176425b503ee7",
+            "templates/home.json": "47a93c2f039e2d15913fc4b5d324058f5c2bbcda13386819f06ba1c98d84cd06",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "72bcf6cbba5a26a199e3ffdc3891a03699ee6dc88de71f4d50849359c883f3d9"
+          }
+        },
+        "engineering": {
+          "files": {
+            "config/settings_data.json": "bcd90ab19de12643c66310370637593f305ea1e9080c285abdc3803af985e1eb",
+            "sections/footer-group.json": "98623ecc29687e904f801575632ecd5f069b380b249b3a116b5b41ddc7cc2e32",
+            "sections/header-group.json": "3f46b5a87251a57c96b3a43c4299a7da5066273a19e3d6f4ff1adf80ce42f671",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "d233efd7c1c08134ad5574353018ea18e6cde3f74728056cb8a2bb083d2d5fa8",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "factory": {
+          "files": {
+            "config/settings_data.json": "6b974fe6b945171daf8aee092614799b4c52c1c5163d74f736880f74a56c5193",
+            "sections/footer-group.json": "e62e78e0282e3d5bda2adc633dda7631e80065ba9878c682ab884d237d14d793",
+            "sections/header-group.json": "85ce8826f4753aadaf17775634cf9435d4ed81793583408e4d3fcf60b6829c15",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "a80ac308935f74e9269b457545bf35990fdb4041a7d240055d7e85010f78dec1",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "grove": {
+          "files": {
+            "config/settings_data.json": "90f8cd4a95ba920a196ba6e5b9d629ff04375349cc2b505fd368dd021a53669a",
+            "sections/footer-group.json": "213a2fdf77280da82f5bac0703d9d6024861a5b347faf235e929a3fcbeb57160",
+            "sections/header-group.json": "9fbeb1f1cae9bc792d61fa71728720c6a109ddb90b9c5ccaf9fca363bdf96411",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "be94f945e8ba857181ec30ac960c9e0df097fd3db152c04f68d32f3b664bd7e2",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "16c5e266b398fa91063dd66daece7bd30165f06eaa206eaed41979214f989495"
+          }
+        },
+        "gym": {
+          "files": {
+            "config/settings_data.json": "21b6900f1781cfe656fd314e82b0d4abf79c1639cba9ca911ac92f916d8f5efd",
+            "sections/footer-group.json": "b780c6de30b23251813c86511570c5a6077c9cae1f19cd30377c2a129e9d27bf",
+            "sections/header-group.json": "13385424b503d78562c526fbbcbfc68ed088267924197157b9afd147bad863b9",
+            "templates/collection.json": "eeae5232f85d2c6a4e3459217183549880507115c008508e193a911e93cb6230",
+            "templates/home.json": "be0fbef02aada0c564b292767abf0907c11b5d7ed2a563cc0c827a821e40ecfe",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "3869681d8b7a3c35869941b0fca38467d133c652f91e264127c5c28bac72bbf3"
+          }
+        },
+        "halloween": {
+          "files": {
+            "config/settings_data.json": "fb9a4708c3505e58d431ba8749cf055bf0e465c057f302c0f7c703193e7cb9d9",
+            "sections/footer-group.json": "05f9b2b06393e4e0d06abd3bd5283f276a0bccb83c10e5c5d23ce5b7f705576b",
+            "sections/header-group.json": "0d6b5207e10f4ca2e1f5e8cbc7b6106f88f7c26b3aaaade5a3723ec626330367",
+            "templates/collection.json": "24f997aa5b4e00c67a2b9be6ad569d4f2860e8ff91f90692468176425b503ee7",
+            "templates/home.json": "0e3ba7a661916f9046b89d199cc76cbb0a71ad48fb7d79ad659e344027be7932",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "e2d4078214e80c45f3f99b1affb39a641ba79477990a96bb422b9d869e209d87"
+          }
+        },
+        "industry": {
+          "files": {
+            "config/settings_data.json": "d2db734847b8ed1538151ecb6a2d683bf9bc9f29825c594a85a79428e3e6db90",
+            "sections/footer-group.json": "b65da0b891f078ad6b3af386a902e5ab34960856bc43393afc8b0f9c1f9a7aa2",
+            "sections/header-group.json": "fc08f0f8bed314547e8e22c95eb0dc7d8447decb2422115922239d04b12c99f3",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "51478777a97a15d93533e885004976e5b6c097e6bbad17e2a0839d88fef14792",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "jewelry": {
+          "files": {
+            "config/settings_data.json": "53f94893f5e08b6afa56c1877809e40fe476ed4b13754b0a34174ec033174714",
+            "sections/footer-group.json": "68538c3e22077fa53a5f4e2a45425aaf07b11e271d56dcf3e15ab4e8006dcaf0",
+            "sections/header-group.json": "a7beb00958a421422b5d0b0b69d51e1eb17468b7a2bcf9f4105c1ef750125c96",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "74b00589b854f41d4ea931ae978d66c12b773fcfba3cb9b3ab2a8afd4d1077a1",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "4e8f9159538499a5a490db190fbb4af60b9ec5b4373bd72f7be4161c06152222"
+          }
+        },
+        "keyboard": {
+          "files": {
+            "config/settings_data.json": "be7aae48b76445f90c59c80a5a7abcfb7f755e0b3d0da5fe3d5769b20c6c404f",
+            "sections/footer-group.json": "0ddedc97d3a5d50bfce93b2d675bca2d19110e455f1716c2df2035b9e214e59f",
+            "sections/header-group.json": "75d10209ce11a8836fbb4120da19e30e40231cef2fddcdfe7253022e7370d582",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "400131c5d252955adb7a2bed449545b1abeb858347210c074fb66b1df5183ccb",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "2aa9183e09a9051f717b4dadb3954470bfc15aa8f795f7c731ec915646ad2816"
+          }
+        },
+        "laboratory": {
+          "files": {
+            "config/settings_data.json": "ce0d030eee49aca2c7f71b3612ea8dce34f002657457d0349b6b2192b525a8f4",
+            "sections/footer-group.json": "0e07f9070069c44e768d7232334255d9316b107c169117deb8abef8690fed3db",
+            "sections/header-group.json": "cfabc145bb5185056f49c4ec08e4d3d4abe83f50561e54bec302b7083a0adf6a",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "cc1f70107bd3c262b2c5c743d44574686884cf258dc5c763e5a9b5ec7c9ce666",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "main": {
+          "files": {
+            "config/settings_data.json": "42fc187ef7f50635c0008b73a96efadce960c7f922919a239885febd81a014c2",
+            "sections/footer-group.json": "34d5c3f9a208f98aa30a67f13026b63c46dd19303a035abaff9e204f409e6aa9",
+            "sections/header-group.json": "07a3bc05aaa4029839495502c07ca344ac558a1c4d3e9d2131070e58cb225826",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "4db1fe9b426460608598bf1e8398aca24d98f7f4ac7bb90066b8f1e8add46e7c",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "manufacturing": {
+          "files": {
+            "config/settings_data.json": "f8b78d56e340e0d17c2d6c92994a7889f372170abe6c9b7034e019a2d5d581fa",
+            "sections/footer-group.json": "0870fd0ec93d00708f7435782647ad99ce6a94c0a1db211c415eeea5118b3fe9",
+            "sections/header-group.json": "b1232ddab81bf3084e6e30d5e6accefcac0849e8ec0693343fb1747f52f906aa",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "fca1a39a3cfc7f70dc7cd2b1cebbb76d927998c2f9c39b8780852fa34c173dbf",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "metallurgy": {
+          "files": {
+            "config/settings_data.json": "b93c58728b1ea85b8b712593111e819aee169261dd8365caaa81ad4473889ef0",
+            "sections/footer-group.json": "be06ed86501a25dde5f5fe029e3d03470e618ff115b9fb4a317259597359582c",
+            "sections/header-group.json": "733c9a2ed50744467b5a8a39747b0f159443bd573123296eab080837222d620e",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "7a022535b977562ba3e589a5c242b3247ab26fd75bc95e5fa7c9b8c09e3e92e5",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "oil_gas": {
+          "files": {
+            "config/settings_data.json": "24870a1fd216458dc238e09928e3e7a2cf3f6255c78f1b4870453509b5e0eeb1",
+            "sections/footer-group.json": "90e065934c547601a6dc6f7d511bd529f2c6d6b0af833c4c087076094f24b08d",
+            "sections/header-group.json": "7ccc7b3f4d976bea4a83b2031c673001fc330e0ac458b9b4ffac74d4a4bf00d5",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "9279a105c9c1b475c63fc8fd21e6d8448e56469d41b9f241d7c254eed5a4c410",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "parade": {
+          "files": {
+            "config/settings_data.json": "00c5a222c63b2f2e7df31e4a6be3dd7fca5e33fa4cef38a20a85f38c3c226989",
+            "sections/footer-group.json": "bbbefa535a8352a0907c9c58fb6324631738aa8b6930b0e80e60e2b33dd0c722",
+            "sections/header-group.json": "a146c75e75ab04c445c0cdd60ce0e66b2b1362bc054689fa1c498ad487939018",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "22be25f46e23666a365259402ccae820357577ac7105eb5e6f9bcf52f0df1db8",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "a627ce9cab2f6a915a4e66263bb8bab45b1bc1ab91daea32cda3c1e2e0c5a6f2"
+          }
+        },
+        "pet": {
+          "files": {
+            "config/settings_data.json": "7af1524a96fea13b19483b46e5d93abd6739d204dc788ebf71128c2a4babea14",
+            "sections/footer-group.json": "cefe31f06744e93c101d56823bfb47838e178ea6afbaf2a5336fbeda0d60e113",
+            "sections/header-group.json": "e31874ffe404c71c7f679dec972c619da40f0ae7e288f0b30e732ae40aa8e0c4",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "fd013e1267882a5d3156b69d1d270a68ce833d1ff30975170cfab61e17de2771",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "3cc1c059a0be5645761f66a48c9a06492032d5378103552294531970bc337676"
+          }
+        },
+        "pod": {
+          "files": {
+            "config/settings_data.json": "bc0d75a5dcc6b64d366914ec03de7a61a0712a8858736b128eb24903defac45f",
+            "sections/footer-group.json": "110f5d387613488240f4bf39b518f936ae5b84db383c45bff20175621f1f4954",
+            "sections/header-group.json": "eed2b7c529fb2bfc369044ab0ebd851a612078a42b767cf31e8c727e037548f0",
+            "templates/collection.json": "dda3c8ac383691ddbb7abd8bfa34a90a93c61245c43857cc71adb3de74edff99",
+            "templates/home.json": "9717eba92c9b5fa27cbeedacb69dc34d2ab88ab18df38c0e270455fbb1441002",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "cd2a24965ecf32f07920e38d116441be51bc8dc106a488644eb6f1fdec96a626"
+          }
+        },
+        "renewable_energy": {
+          "files": {
+            "config/settings_data.json": "a7584cc8b9f1c4ae2be9f0c395a4bf070be85d7251acb4f48927a12bfc947585",
+            "sections/footer-group.json": "29e54bf0d49d4aebd3dc5a9eedf88f305d68bafba7766b88559daf4e85426cf3",
+            "sections/header-group.json": "6138a5ca544e053113912e9576f952abbf65a2ce228d7a7e11c2e40abb8632f7",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "f095e5ca9fa1ccbc835089a3edb242a1ee1a539b974ac00b96a431101a113bf8",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "robotic": {
+          "files": {
+            "config/settings_data.json": "05b2e3ec0decd167696c0e21d82ae304e553fc5caa917f85f6028675472977b8",
+            "sections/footer-group.json": "4d25acb2884f912fc5b7e92a8d6f63f1e95a8d5a664e3d850397fafbf623d309",
+            "sections/header-group.json": "e6979d3e09713ee4ead0eb93d81dcbdfaa8d40c16565086db1d65325d7a36461",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "fae011ea0e3cd1fe9691366117fb58614d306f6c3b8803c8b60845cde8940863",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "sapphire": {
+          "files": {
+            "config/settings_data.json": "6e373a37877f2473e3e5a876ecd6d793171e137661183c0cde7d2b41da7dd8c5",
+            "sections/footer-group.json": "508ecf9598501c26964530a18549426b1d1365b39a25129b93c38070bc16434a",
+            "sections/header-group.json": "d9754b5ffcf3ccc9e67f27fad6b690e30f625f1fb6815f1622055bab75bae84b",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "e91beb13f3b8263d22cb81a51d70ada65a8e282297de1bb560e3fd4325e51e00",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "3cc1c059a0be5645761f66a48c9a06492032d5378103552294531970bc337676"
+          }
+        },
+        "smartlight": {
+          "files": {
+            "config/settings_data.json": "740e326160cfadac4b949f3df7c4c4549997d3beda9c16fbe7ca6ed59c721c9c",
+            "sections/footer-group.json": "2064056a9d05cd75154b19739b8f884280cada5b91738452047d13791a06e9bf",
+            "sections/header-group.json": "b772a04a77057906ef0e38575cb68af3d6bb77e0bb40118952682ab0594d917d",
+            "templates/collection.json": "24f997aa5b4e00c67a2b9be6ad569d4f2860e8ff91f90692468176425b503ee7",
+            "templates/home.json": "9a936837a5b6a065352706db6ec462747a6c5d6a2189792ab41e36cb333a2f69",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "e2d4078214e80c45f3f99b1affb39a641ba79477990a96bb422b9d869e209d87"
+          }
+        },
+        "sneaker": {
+          "files": {
+            "config/settings_data.json": "16867ae40543e542b5ad4d26860d3f6b8a7cb6f4c4206531cbc1cdd99a39d91e",
+            "sections/footer-group.json": "8ba45ec7e92ccb3e620d6826840636252661deae1909c43a2ff9850728f6d3d0",
+            "sections/header-group.json": "7d9e82a1d961df42791b60ecc9c80d4cce2c25cc0cf770ed9ba4e21a43ae84cf",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "061a65058b04821e95e503cf1b8c3bbe8aee3b916094b4abaf90b9827bc14037",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "e0b3199bf07fbfe9bed004fbb995d6ac91bf1df471968455ad345de4ea782e22"
+          }
+        },
+        "speaker": {
+          "files": {
+            "config/settings_data.json": "606eeda276f8d70cd629968d656d452c60e36ddf8ea5365a0a68dc5ecedb0421",
+            "sections/footer-group.json": "81e3a5994e85b9ba95cdfc0d58b182652d55d83ebae43ab5eddfe4ce1bb9249a",
+            "sections/header-group.json": "a7a449453e7b9567f8661cc663a0ad9d423403adf882e7168c69cda8244a7e8b",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "1a65ec7ac16f27230d7f562ed0d5ec9411d70f647f3e4aa852aaa3f7c43c58ce",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "3cc1c059a0be5645761f66a48c9a06492032d5378103552294531970bc337676"
+          }
+        },
+        "surfboard": {
+          "files": {
+            "config/settings_data.json": "be37766bc923786123d62a69afaf6c00f7e517b066d1cdfb0fbb8f186d0e9f22",
+            "sections/footer-group.json": "30ab62f06521cf48fe1a290728a3c6ea340ee324b7aabebcbfd1287db7d53bea",
+            "sections/header-group.json": "84bc68890882c41423c0e24e40d41a5c0f244428cbd54a27bd224a0cb43e8685",
+            "templates/collection.json": "ee041b9fe4f97a58df31be232c0942cd40725454f1719457453b0dd846aa0f26",
+            "templates/home.json": "078ab86e540b5f6505bc9cb45cc5e0b5b3b439e30ae521c8acd4b2033a9c352f",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "3cc1c059a0be5645761f66a48c9a06492032d5378103552294531970bc337676"
+          }
+        },
+        "textile_industry": {
+          "files": {
+            "config/settings_data.json": "cbf6bbeec2a9c310a89e9c99a879dd91e0d7d14bfe62fa3b809fdf225596caf5",
+            "sections/footer-group.json": "23e77b1d2e66a5529bb7d2e5cf3d5e0231a876c0366962f92300e036def7beea",
+            "sections/header-group.json": "da0e0d2546a61446ced9f57e3680e0881331d0d47f3af7275cfcd5162bb54ad0",
+            "templates/collection.json": "23386ff8fffb29d34608dedbec8de1924edcfa84be324b9060e55eb46806070c",
+            "templates/home.json": "999ac9d76ff3f3a87eed9a6725c4889973256b2166712c57c2bc4e562e7a9c19",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6",
+            "templates/product.json": "59ada0036701b258c352dbac5df9399b12288ded83d40f491ff735431fd73d28"
+          }
+        },
+        "watch": {
+          "files": {
+            "config/settings_data.json": "006cd4831dab8a8a7eb68f1e056a0c9cc0c546e6f15e48d14c041485686f13b1",
+            "sections/footer-group.json": "ecdc5a7e743aa9a78c749efe348a8944d3833c4fb06cae5ddfa31be62b632214",
+            "sections/header-group.json": "3311ae97437ea304c0d2f5280c1aa776d7d1fef140dab8d5d8261115bc4136bd",
+            "templates/collection.json": "24f997aa5b4e00c67a2b9be6ad569d4f2860e8ff91f90692468176425b503ee7",
+            "templates/home.json": "03a2e5998e43f584e2925e4be8b6c36415d80fc2138061276c722289edc6cba4",
+            "templates/page.about-us.json": "f4863ed6107dc5c7e5c9e016dc07cd276573d0e9d7329484bfa2d3551ed845b6"
+          }
+        }
+      }
+    },
+    "new_default_theme_b2b": {
+      "files": {},
+      "industries": {
+        "abode": {
+          "files": {
+            "config/settings_data.json": "e75b88917a822c4d1a1176860b50a77a58cedeb2e3bcb91a050c21f07f75d762",
+            "sections/footer-group.json": "31649c34ccd1834bf0fead6fe5b310023f6942770e5b602703e6fa629f717ed3",
+            "sections/header-group.json": "942088718eadd2583b2c36e03a01f2f08ca89c379db16f4059a7abbe665c1bc2",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "99e1507d0bcc263ed83717dbccdb1f6f8024cc0853bb2a5d1cbd1e29468aabcc",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "agriculture_industry": {
+          "files": {
+            "config/settings_data.json": "5ec05a545adc9681d5c3252952c6cc666ef98e5cb47056355631e655fc57568a",
+            "sections/footer-group.json": "694779101462f5c3a73100794f0362d6130e13d06933a1ff9198d3c23c8a541f",
+            "sections/header-group.json": "8e6b02350e5b5e91f5ef074f6ca57c08a6ee975d8fc0199b13b715ce936078da",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "8d4ef79ac1bd09efca7b482d5d235d3c68a7021d8f2b1e2880c3983473eddd4f",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "architecture": {
+          "files": {
+            "config/settings_data.json": "e328433695dd0116c3d58fe1d13df492761d39e8b24bc995cafd39cbc5f12f8e",
+            "sections/footer-group.json": "5c98850febeeaf4f1d0a59e10bf1e1e1bdb443cdabb11c64f675ca34ecf6f10b",
+            "sections/header-group.json": "37790e39827857e82bf148817f33ce0810d47615f9be385a49915cf130ef4f4a",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "7085d813347ddec327bf6d092b2e8b8c003ef872cfe8f79c5c5bc738cc3c6a66",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "automation": {
+          "files": {
+            "config/settings_data.json": "cc0f2c9e6590f68a2a9545e0ab41673cf69458b074f7d0350e6e276ed50795f9",
+            "sections/footer-group.json": "5f773160d078e4568136484143d7ddb94984108bab1b3f35eb21768611977755",
+            "sections/header-group.json": "45ed728a6c70fd76baae7ff616aa5e82d143d9f09cc71101412513aa1d30e08b",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "431fbb74f95dc87043ca04dbd92f6acda1f6d48e288137554efe858295cba056",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "build_forge": {
+          "files": {
+            "config/settings_data.json": "e9ba4c65e063823406cb5c31aca651f1f2efe6a2a679706d9ef9b5ce085d3177",
+            "sections/footer-group.json": "58116105ac6138fd081c5631d3e596b9237c2ac414cc55443998e97d9081ffa7",
+            "sections/header-group.json": "0ab97e69ab81b2f29391f5918281045895b1d5caff3fc2430ba2237157a5e846",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "211cf19c485d550dbd86e45da48f54b5e3114d44aa91418738d5184242e605f4",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "construction": {
+          "files": {
+            "config/settings_data.json": "b982f6b1a7a11262d70a5a13b688684e871545334952bbc0a661245c7a16641a",
+            "sections/footer-group.json": "65b162407086d21268f0caeed92bd966286c4c837ec7b50f277de691108af6a2",
+            "sections/header-group.json": "2b47b6d58ac61f44afede33ffcdc2c207beb2b4c680099cf3ec4f1ee11eca1ff",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "1116244ce46d5754c5597a129e26dce0db8b45a605aa11b7c49a1fc34a55c276",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "engineering": {
+          "files": {
+            "config/settings_data.json": "247f3d79f6d09fe667c80028ddc3286be5a1c471c827e8721f638f25e6b34b8e",
+            "sections/footer-group.json": "5140c7387ad1a08663a3bd4ec5a58ae7eaf727aeb307970baf06b4ee3009ddb8",
+            "sections/header-group.json": "2a848412ec63208c8f2cda05d7cce9ba0a02fe2cd04a30ff05afd87faa97b20c",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "d233efd7c1c08134ad5574353018ea18e6cde3f74728056cb8a2bb083d2d5fa8",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "factory": {
+          "files": {
+            "config/settings_data.json": "252f37aefe30077f4f751b79ddfaf4e53d8957df7e649999d34f8862198ac7f9",
+            "sections/footer-group.json": "0da64d8aa49fed74b20d2586010f2066166ffc928f0b09b0288794c7dd631292",
+            "sections/header-group.json": "10499dd5a06ec7c10fdf9e5a8da173e7140d717fc40768b38aea48a3cb76c8b7",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "a80ac308935f74e9269b457545bf35990fdb4041a7d240055d7e85010f78dec1",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "industry": {
+          "files": {
+            "config/settings_data.json": "655af0bfe0c53bf957f756c17802d67c93f89a035018d72ab5ca1b1c05f529dd",
+            "sections/footer-group.json": "5b14bddcaec2f3837b8f5df279f4fd4ae131f1060434fd243e4ef6f151f454be",
+            "sections/header-group.json": "501c532ed298ca44d0423a555a901e7748bde01cb5dae3a3cf87293c01697272",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "51478777a97a15d93533e885004976e5b6c097e6bbad17e2a0839d88fef14792",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "laboratory": {
+          "files": {
+            "config/settings_data.json": "d9ea2690154da93bfa7d55f044f161a10efe65b413b72bdf6681d616d908907c",
+            "sections/footer-group.json": "c1eb4d5fa2a9d8d86b4f948e1da101690af708a1010eb5ba98e92f88ef75666c",
+            "sections/header-group.json": "2f8692e217a4e2ab3de25ad58891b86a22f63f2d9c0287659865b4f01d34df4c",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "cc1f70107bd3c262b2c5c743d44574686884cf258dc5c763e5a9b5ec7c9ce666",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "manufacturing": {
+          "files": {
+            "config/settings_data.json": "10b74662dc2713a5c69e07a99ce2764da89508c11f398ae7e9e5750f58ce8b7a",
+            "sections/footer-group.json": "cb1348577f5a00553d8b20b7e7373e675bfbb507d01d2b221e898a64cf181f8d",
+            "sections/header-group.json": "255b26a4ca3be69126493e7938aee46d4e7d2870a686ac3b8f1022090f8d8e46",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "fca1a39a3cfc7f70dc7cd2b1cebbb76d927998c2f9c39b8780852fa34c173dbf",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "metallurgy": {
+          "files": {
+            "config/settings_data.json": "9fda2b46807f629ffc1a478882449cf330fbafbb70f06dd2d28e5c48c9925220",
+            "sections/footer-group.json": "eda436604c837316a4b94c2a886de56e01342714776cd887a9c51fe8fc3e14b4",
+            "sections/header-group.json": "b2d9d1a97b771575bbc07d40c8d95b0551ae08f92172d3a5495c137e7153bbac",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "7a022535b977562ba3e589a5c242b3247ab26fd75bc95e5fa7c9b8c09e3e92e5",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "oil_gas": {
+          "files": {
+            "config/settings_data.json": "11b5a5e58e66bb01a50949d2913696e281d0d9800f3009c9645adc031fc0fe6a",
+            "sections/footer-group.json": "7b6fcde459f4de4bc04d0ce9a4fea67d0f36bd275ecdc6cc7ecff9cf9c6e3380",
+            "sections/header-group.json": "a99693713155d554e37405e894f83b3c0eb6d4d69db13718275b5133b6b12a4e",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "9279a105c9c1b475c63fc8fd21e6d8448e56469d41b9f241d7c254eed5a4c410",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "renewable_energy": {
+          "files": {
+            "config/settings_data.json": "5e08d57c37143447abc2b5d241086c158926cfe483b73fe6fe0cda2df15d7b11",
+            "sections/footer-group.json": "ef32751193962d0cfa919f60a3dd54896d11cef9fe08822e15a18337fb729548",
+            "sections/header-group.json": "8047023c61e2b96d385cd1e2204702206d4db18915496e8234820a78f68d6c36",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "f095e5ca9fa1ccbc835089a3edb242a1ee1a539b974ac00b96a431101a113bf8",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "robotic": {
+          "files": {
+            "config/settings_data.json": "9e9237d2238131924da4b38d504f973cb0711ebc9707976690d83c888e7c2f10",
+            "sections/footer-group.json": "d88c522ab25bd5c788a4003da3ef358e47716db3b1157da5479b73d787b17e7c",
+            "sections/header-group.json": "2a1a448bc7c542c08e08b86249e9d1d200e9c156eb05e39c5d5ab74b12a64a67",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "fae011ea0e3cd1fe9691366117fb58614d306f6c3b8803c8b60845cde8940863",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        },
+        "solar": {
+          "files": {
+            "config/settings_data.json": "3917031acc893331eaf023c7e89d3b6e2884fb9ee855ffef751d614286c34d66",
+            "sections/footer-group.json": "4f790280a6e07272e1eb605c167d860ee2eedf3687b1234830ce7d7551aef282",
+            "sections/header-group.json": "b3fbe84f944ba934ff5ec62c4788d520d6440d71771ef2af087dc8c10e78da1d",
+            "templates/blog_article.json": "8da96b5f1a167d7ff4755d546cc550bd6244a8fca38fff9ed1e0772272309e35",
+            "templates/blog_collection.json": "5e25b9389ee32f4e57b1f15ccb79267ede0a65b961a2a4f03720dc5891035825",
+            "templates/collection.json": "2169efbbf7e6f57072f8ac20d301177b10f9f356d0e4468b2450604e03d1fdf3",
+            "templates/contacts.json": "0f7ea3fbd70c704f6304915fddb8e60a8cf99ae0ad22665e8c155e80e8a30e86",
+            "templates/home.json": "15867e4ffa3d43236870d83f878d42cf2902e3a10703e7b36bd828349ac17c52",
+            "templates/page.json": "e55eebd49687903d5ab88eb4fec0fedbde8f96b204aa256cdfee91ee618f8f38",
+            "templates/product.json": "cfcd585d5e3c1b51488a08eaa0e36a63ddd6c4c5d0ebc18ba3820a2055afa5e6"
+          }
+        },
+        "solar2": {
+          "files": {
+            "config/settings_data.json": "250ac09afc634314fe14077ad575ed96d08cb52a2c29547598fb4db58b085d4e",
+            "sections/footer-group.json": "4f790280a6e07272e1eb605c167d860ee2eedf3687b1234830ce7d7551aef282",
+            "sections/header-group.json": "619bfc461f725728303a9c3cca172f6fd453c258b5d2e2714957f4aabc1e1d71",
+            "templates/blog_article.json": "8da96b5f1a167d7ff4755d546cc550bd6244a8fca38fff9ed1e0772272309e35",
+            "templates/blog_collection.json": "5e25b9389ee32f4e57b1f15ccb79267ede0a65b961a2a4f03720dc5891035825",
+            "templates/collection.json": "a21ca85455c6c0c7286945c64bf4601fedc6847dc825ee9e0a4f885df6b7517a",
+            "templates/contacts.json": "0f7ea3fbd70c704f6304915fddb8e60a8cf99ae0ad22665e8c155e80e8a30e86",
+            "templates/home.json": "d84648ccff2c3e9350743a04c05a3313d31b104f255420b63fee3c66cd23de54",
+            "templates/page.json": "e55eebd49687903d5ab88eb4fec0fedbde8f96b204aa256cdfee91ee618f8f38",
+            "templates/product.json": "cfcd585d5e3c1b51488a08eaa0e36a63ddd6c4c5d0ebc18ba3820a2055afa5e6"
+          }
+        },
+        "solar3": {
+          "files": {
+            "config/settings_data.json": "99055eed58c1965736a20e5b0ffde84cac75315bb497a3a5a2f26b6edc7a422f",
+            "sections/footer-group.json": "20fbf76aabe6ee767fc326e40134ce175a67db80817183fa766a812225822ec2",
+            "sections/header-group.json": "a0bf18d01e6fccc2b16b538b391d7fecf8291324e301f2fc74d536b237653c3e",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "3132d75d7daf96941b134b85724af5e735377265e562fcedc997e074a58e709a",
+            "templates/collection.json": "2169efbbf7e6f57072f8ac20d301177b10f9f356d0e4468b2450604e03d1fdf3",
+            "templates/contacts.json": "9f384fea2bb59feea861fc6c362eb44d96b329cbb12df6ba2e4f540d1b426a0b",
+            "templates/home.json": "66e423573ede3b898f02c3ad586cf5ec79c5e63f3b634661db57f38418149d33",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "7aec76b2b452542eae2f99ca83ffcf08d08acfe8b26b10fa8fd241255a079ae8"
+          }
+        },
+        "textile_industry": {
+          "files": {
+            "config/settings_data.json": "a73b997b81bba58c562519c77a5cb31e46ec590899b88799796024ac13bd4d68",
+            "sections/footer-group.json": "23e77b1d2e66a5529bb7d2e5cf3d5e0231a876c0366962f92300e036def7beea",
+            "sections/header-group.json": "900f23ea5c1bc84bc09afa85a9460fcf80f7b86533f7d9f49e3c775176129069",
+            "templates/blog_article.json": "5abae8122b8c535ef4e7a4385fc791a9d8995055f82a88d5468e283ec2186bfe",
+            "templates/blog_collection.json": "566134962fc17dea31c5795de3e578efad8dec459ea14f308c8c8dc559e6e7b2",
+            "templates/collection.json": "e80199c203d6bfaa8f44b64925226e2ccd2c07d49c26086648c93f60a71b8fc8",
+            "templates/contacts.json": "49320cf45fca695126072de0c767246deee73a7bfc08e94e31eabc65c59f929d",
+            "templates/home.json": "999ac9d76ff3f3a87eed9a6725c4889973256b2166712c57c2bc4e562e7a9c19",
+            "templates/page.json": "5c701b39ee87729ef9f11735e733c9cd85ad0b93bd3e91b79f613d6983798eb6",
+            "templates/product.json": "dac17c245e5145ece28fec927866cd50511534b499428993383c67ddba1587ad"
+          }
+        }
+      }
+    }
+  },
+  "stats": {
+    "templates": 59,
+    "logicalFiles": 547,
+    "uniqueObjects": 256,
+    "logicalBytes": 8967061,
+    "objectBytes": 4850472
+  },
+  "contentHash": "cf7aaf09deda313cf9f4e5592a8776bf5cd1d37c081f3a5e04278155c8362b9d"
+}
