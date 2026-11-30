@@ -70,7 +70,8 @@ node scripts/base/preflight-check.js     # code 200 → 就绪
 然后直接跟 Agent 说：**「这家店现在有哪些商品？」**
 
 > **你需要一个 AIMYSHOP 店铺。** 本仓库是驱动 AIMYSHOP SaaS 后台（`/apimanager666`）的客户端，
-> 服务端本身不在开源范围内。
+> 服务端本身不在开源范围内。还没有店？[到 aimyshop.com 注册](https://www.aimyshop.com/)，
+> 30 天免费试用、不用绑卡；然后在后台取 API Token，按上面的命令绑定即可。
 
 ---
 

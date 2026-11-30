@@ -72,6 +72,8 @@ Now just talk to your agent: *"这家店现在有哪些商品？"*
 
 > **You need an AIMYSHOP store.** This skill drives the AIMYSHOP SaaS backend
 > (`/apimanager666`). The repo is the *client*; the service itself is not included.
+> No store yet? [Create one at aimyshop.com](https://www.aimyshop.com/) — 30-day trial, no credit card.
+> Then take the API token from the store admin and bind it above.
 
 ---
 
