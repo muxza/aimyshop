@@ -93,6 +93,29 @@ Everything is described in the repo: `docs/` is the manual the agent reads, `scr
 
 ---
 
+## Coming from Shopify?
+
+AIMYSHOP is Shopify-shaped on purpose — same concepts, same theme layout, same template language — with one
+difference that matters here: **the entire admin is an API, so an agent can actually operate it.**
+
+- **Products** — import a Shopify product export CSV as-is (`detect-shopify-csv.js` → `import-shopify-csv.js`;
+  multi-row variants and image-only rows are grouped by `handle`), or pull the data straight from a live store
+  through the `shopify` plugin with an Admin API token (GraphQL is the way now; REST still works for legacy apps).
+  Sync covers products, collections, blog collections, articles and custom pages, **with their relations preserved**.
+- **Themes** — the theme tree is the Shopify one (`layout/`, `templates/`, `sections/`, `snippets/`, `assets/`,
+  `config/settings_data.json`), the templating language is Liquid, and section schemas accept Shopify aliases
+  (`image_picker`, `collection`, `page`, `link_list`). A Shopify theme's sections can be ported and rebuilt here —
+  by hand, or by the agent, with the skill's browser acceptance as the pass/fail gate.
+- **The one deviation that bites** — in the new architecture `section.blocks` is an object: iterate
+  `section.block_order` and index `section.blocks[key]`, not Shopify's `{% for block in section.blocks %}`.
+  The theme rules encode this, so ported markup gets flagged instead of silently rendering empty.
+- **SEO** — keep old paths alive with the URL-redirect module, then let the GEO pass regrade every entity.
+
+What this is **not**: a one-click theme importer, and checkout is not theme-editable (same as Shopify's hosted
+checkout). It is a port-and-rebuild path — which is exactly the part an agent is good at.
+
+---
+
 ## The GEO part, in one paragraph
 
 AI answer engines now take the click before it happens. Being *ranked* is no longer the same as being

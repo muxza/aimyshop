@@ -91,6 +91,29 @@ node scripts/base/preflight-check.js     # code 200 → 就绪
 
 ---
 
+## 从 Shopify 过来？
+
+AIMYSHOP 是照着 Shopify 的形状做的——同样的概念、同样的主题目录、同样的模板语言——但有一处关键不同：
+**整个后台就是一套 API，Agent 真的能操作它。**
+
+- **商品**——Shopify 导出的商品 CSV 可以直接导入（`detect-shopify-csv.js` → `import-shopify-csv.js`，
+  多变体行和纯图片行会按 `handle` 归组）；也可以用 `shopify` 插件 + Admin API Token 从线上店铺拉数据
+  （现在走 GraphQL，老的 REST 应用仍可用）。同步范围：商品、专辑、博客专辑、博客文章、自定义页面，
+  **关联关系（商品↔专辑、专辑↔文章）一并保留**。
+- **主题**——目录结构和 Shopify 一致（`layout/`、`templates/`、`sections/`、`snippets/`、`assets/`、
+  `config/settings_data.json`），模板语言是 Liquid，section schema 还接受 Shopify 的别名写法
+  （`image_picker`、`collection`、`page`、`link_list`）。所以一套 Shopify 主题的 section 可以搬过来重建——
+  手工搬，或者交给 Agent 搬，最后用 Skill 的真实浏览器验收卡通过线。
+- **唯一会踩的坑**——新架构里 `section.blocks` 是对象：要遍历 `section.block_order` 再取
+  `section.blocks[key]`，不能用 Shopify 的 `{% for block in section.blocks %}`。这条已经写进主题规则，
+  搬错的模板会被检查出来，而不是静默渲染成空白。
+- **SEO**——旧的 URL 用跳转模块兜住，再让 GEO 流程把每个实体重新评级。
+
+**它不是什么**：不是一键主题导入器，结账页也不允许二次开发（和 Shopify 托管结账一样）。
+这是一条「搬过来、重建」的路——而这恰好是 Agent 擅长的那部分。
+
+---
+
 ## GEO：一句话说清
 
 AI 直接给答案的时代，**被排名**已经不等于**被引用**。
