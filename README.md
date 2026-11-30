@@ -51,10 +51,10 @@ Each line below is a single prompt to Claude Code, Codex, or any host that reads
 
 ```bash
 # Claude Code
-git clone https://github.com/muzxa/aimyshop.git ~/.claude/skills/aimyshop-skill
+git clone https://github.com/muxza/aimyshop.git ~/.claude/skills/aimyshop-skill
 
 # Codex / other hosts that discover SKILL.md
-git clone https://github.com/muzxa/aimyshop.git ~/.codex/skills/aimyshop-skill
+git clone https://github.com/muxza/aimyshop.git ~/.codex/skills/aimyshop-skill
 
 cd ~/.claude/skills/aimyshop-skill
 npm ci --omit=dev          # only native dependency: @resvg/resvg-js (SVG → image)

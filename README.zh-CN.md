@@ -50,10 +50,10 @@
 
 ```bash
 # Claude Code
-git clone https://github.com/muzxa/aimyshop.git ~/.claude/skills/aimyshop-skill
+git clone https://github.com/muxza/aimyshop.git ~/.claude/skills/aimyshop-skill
 
 # Codex / 其他按 SKILL.md 发现的宿主
-git clone https://github.com/muzxa/aimyshop.git ~/.codex/skills/aimyshop-skill
+git clone https://github.com/muxza/aimyshop.git ~/.codex/skills/aimyshop-skill
 
 cd ~/.claude/skills/aimyshop-skill
 npm ci --omit=dev          # 唯一原生依赖：@resvg/resvg-js（SVG 出图）
