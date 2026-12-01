@@ -33,6 +33,29 @@ This skill is the opposite bet:
 
 ---
 
+## Live demo
+
+A real storefront this skill built, seeded and keeps: **<https://5172bbaa85.aimyshop.com/>**
+— 15 fabric SKUs, 4 collections, English, USD, half-metre cuts.
+
+Three things are worth a look, because they are the point:
+
+- **`/llms.txt`** and **`/capi/geo/product/info?handle=…`** — the machine-readable layer. An assistant
+  reads JSON here instead of scraping HTML.
+- **Home page head** — one `<h1>`, a real `<title>` and description, and `WebSite` + `SearchAction` JSON-LD.
+- **Product pages** — generated GEO fields: summary, key features, FAQ, search terms, each one traceable
+  to that product's own copy.
+
+| Desktop | Mobile |
+| --- | --- |
+| ![Demo store, desktop view](assets/demo/desktop.jpg) | ![Demo store, mobile view](assets/demo/mobile.jpg) |
+
+![Product page with generated GEO data](assets/demo/product.jpg)
+
+No admin URL and no token live in this repository — the demo is public and read-only.
+
+---
+
 ## What you can hand to the agent
 
 Each line below is a single prompt to Claude Code, Codex, or any host that reads `SKILL.md`:

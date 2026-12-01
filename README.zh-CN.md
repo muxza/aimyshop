@@ -32,6 +32,27 @@
 
 ---
 
+## 在线 Demo
+
+这是用本 Skill 建起来、并且一直在维护的真实店铺：**<https://5172bbaa85.aimyshop.com/>**
+——15 个面料商品、4 个专辑，英文站、USD 结算、半米起售。
+
+有三处值得点开看，因为它就是这个仓库的意义：
+
+- **`/llms.txt`** 和 **`/capi/geo/product/info?handle=…`** ——机器可读层。AI 读的是 JSON，不是爬 HTML。
+- **首页 head** —— 一个 `<h1>`、真实存在的 `<title>` 与 description，以及 `WebSite` + `SearchAction` 结构化数据。
+- **商品页** —— 生成的 GEO 字段：摘要、核心特征、FAQ、检索词，每一条都能追回该商品自己的原文。
+
+| 桌面端 | 手机端 |
+| --- | --- |
+| ![Demo 店铺桌面端](assets/demo/desktop.jpg) | ![Demo 店铺手机端](assets/demo/mobile.jpg) |
+
+![带 GEO 数据的商品页](assets/demo/product.jpg)
+
+仓库里不含后台地址、不含 Token——这个 demo 是公开只读的。
+
+---
+
 ## 一句话能交给它什么
 
 下面每一行，都是对 Claude Code、Codex 或任何支持 `SKILL.md` 的宿主说的一句话：
